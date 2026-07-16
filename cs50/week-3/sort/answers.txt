@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?: For a big list of numbers, sort1 performs much worse than the others. But for a sorted list, it is very fast
+
+sort2 uses: Merge Sort
+
+How do you know?: Independently of the size of the list, sort2 is very fast
+
+sort3 uses: Selection Sort
+
+How do you know?: For a big list of numbers, it is relatively fast, although slower than sort2, and maintains a constant time for all types of list.
